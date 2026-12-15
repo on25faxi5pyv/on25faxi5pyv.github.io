@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>异族另类与猪另类在线_小众另类文化在线观看_异族另类与猪另类在线社区</title>
+<meta name="description" content="异族另类与猪另类在线是一处专注于细分另类影像与亚文化内容的在线阅读与观看平台，提供专题精选、创作者访谈、更新资讯与社区讨论，让异族另类与猪另类在线爱好者便捷浏览。">
+<meta name="keywords" content="异族另类与猪另类在线,异族另类,猪另类,另类影像,亚文化社区">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="异族另类与猪另类在线_小众另类文化在线观看">
+<meta property="og:description" content="异族另类与猪另类在线平台，专注另类影像精选、专题解析与社区互动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#5a3d8a;
+  --main-deep:#3d2a5f;
+  --accent:#e0723c;
+  --accent-soft:#f6b48c;
+  --bg:#f4f2f9;
+  --bg-alt:#ffffff;
+  --ink:#241f33;
+  --ink-soft:#5b5468;
+  --line:#e2dcee;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,40,100,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+ul{list-style:none;margin:0;padding:0;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;flex-wrap:wrap;
+}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--main-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.7em;height:.7em;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--main));
+  display:inline-block;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;
+  background:var(--main);color:#fff;border:0;
+  padding:.45rem .9rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;
+  font-size:.93rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:#efe9fa;color:var(--main-deep);}
+.header-search{display:flex;gap:.4rem;align-items:center;}
+.header-search input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;width:11rem;color:var(--ink);
+}
+.header-search button{
+  border:0;border-radius:10px;padding:.45rem .85rem;
+  background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.header-search button:hover{background:#c95c2a;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% 0%,rgba(224,114,60,.18),transparent 70%),
+    linear-gradient(160deg,#3d2a5f,#5a3d8a 55%,#4a3572);
+  color:#f3efff;
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2.6rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-14vw;
+  width:34vw;height:34vw;border-radius:50%;
+  background:rgba(224,114,60,.16);filter:blur(6px);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;
+  gap:clamp(1.2rem,3vw,3rem);align-items:center;position:relative;z-index:2;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.55rem);
+  line-height:1.3;margin:.2rem 0 .9rem;letter-spacing:.01em;
+}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:
+    var(--accent-soft);border:1px solid rgba(246,180,140,.5);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+.hero p{color:#dcd3f0;margin:0 0 1.4rem;max-width:46ch;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:12px;padding:.7rem 1.3rem;
+  font-weight:700;font-size:.95rem;border:0;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,114,60,.35);}
+.btn-primary:hover{background:#c95c2a;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:transparent;color:#f0e9ff;border:1px solid rgba(240,233,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-2px);}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(20,10,45,.45);
+  border:1px solid rgba(255,255,255,.14);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;
+  margin-top:1.6rem;max-width:32rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+  border-radius:12px;padding:.65rem .5rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.15rem;color:#fff;}
+.hero-stats span{font-size:.78rem;color:#cdc2e6;}
+
+/* generic section */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.16em;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.35rem 0 .5rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-soft);margin:0;max-width:62ch;}
+.alt-bg{background:var(--bg-alt);}
+
+/* filter */
+.filter-bar{
+  display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main);}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);}
+
+/* cards */
+.card-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(58,40,100,.16);border-color:#d6c9f0;}
+.card-media{position:relative;overflow:hidden;background:#efe9fa;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(61,42,95,.85);color:#fff;font-size:.75rem;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.5;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem;flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#8c849c;}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;font-size:.8rem;padding:.3rem .65rem;cursor:pointer;
+  transition:all .2s;font-weight:600;
+}
+.act:hover{border-color:var(--accent);color:var(--accent);}
+.act.liked{background:#fdeee5;border-color:var(--accent);color:#c2521f;}
+.act.saved{background:#eaf5f0;border-color:var(--ok);color:#1f7355;}
+
+/* columns */
+.cols-2{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.cols-2 img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.article-list li{
+  border-bottom:1px dashed var(--line);padding:.9rem 0;
+  display:flex;gap:.9rem;align-items:flex-start;
+}
+.article-list li:last-child{border-bottom:0;}
+.article-list .num{
+  font-weight:800;color:var(--accent);font-size:1.05rem;min-width:1.6rem;
+}
+.article-list h3{font-size:1rem;margin:0 0 .25rem;}
+.article-list p{margin:0;font-size:.87rem;color:var(--ink-soft);}
+
+/* feature panel */
+.feature-panel{
+  background:linear-gradient(135deg,#3d2a5f,#5a3d8a);
+  color:#efe9fb;border-radius:22px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:1.4rem;
+}
+.feature-panel h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.75rem);color:#fff;}
+.feature-panel p{color:#d6ccec;margin:0 0 1rem;font-size:.94rem;}
+.mini-stat{background:rgba(255,255,255,.09);border-radius:14px;padding:1rem;}
+.mini-stat strong{display:block;font-size:1.5rem;color:var(--accent-soft);}
+.mini-stat span{font-size:.85rem;color:#cfc4e8;}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q .arrow{color:var(--accent);transition:transform .25s;font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(90deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:26rem;padding-bottom:1rem;}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+.comment-box h3{margin:0 0 .9rem;font-size:1.05rem;}
+.comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line);}
+.comment:last-of-type{border-bottom:0;}
+.comment .avatar{
+  width:2.5rem;height:2.5rem;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent-soft),var(--main));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.comment .who{font-weight:700;font-size:.92rem;}
+.comment .time{font-size:.75rem;color:#8c849c;margin-left:.5rem;font-weight:400;}
+.comment p{margin:.25rem 0 0;font-size:.88rem;color:var(--ink-soft);}
+.comment-more{margin-top:.8rem;display:none;}
+.comment-more.show{display:block;}
+.toggle-comments{
+  margin-top:.9rem;border:0;background:#efe9fa;color:var(--main-deep);
+  border-radius:10px;padding:.5rem 1rem;font-weight:700;cursor:pointer;font-size:.88rem;
+}
+.toggle-comments:hover{background:#e3d9f7;}
+
+/* footer */
+.site-footer{
+  background:#241f33;color:#c8c0d8;padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+  margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#b3aac4;}
+.site-footer a{color:#cfc4e8;font-size:.88rem;}
+.site-footer a:hover{color:var(--accent-soft);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#9389a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#2b2244;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:120;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:var(--main);color:#fff;font-size:1.1rem;
+  cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 8px 22px rgba(58,40,100,.35);z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--main-deep);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .cols-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .header-inner{padding:.6rem 0;}
+  .main-nav{
+    width:100%;display:none;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .header-search{width:100%;}
+  .header-search input{flex:1;width:auto;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cols-2 img{order:-1;}
+  .feature-panel{padding:1.3rem;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>异族另类与猪另类在线</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#picks">精选内容</a></li>
+        <li><a href="#topics">专题解析</a></li>
+        <li><a href="#voices">创作者说</a></li>
+        <li><a href="#index">索引清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="header-search" id="searchForm" role="search">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">站内搜索</label>
+      <input type="search" id="searchInput" placeholder="搜索另类专题…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">另类影像 · 亚文化观察</span>
+      <h1>异族另类与猪另类在线：一个为细分影像爱好者而建的阅读与观看社区</h1>
+      <p>这里聚合异族另类与猪另类在线的专题片单、创作者访谈与更新资讯。我们用克制的编辑视角，把散落在各处的小众影像整理成可检索、可讨论、可持续更新内容库，让每一次点击都能抵达真正想看的作品。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#picks">开始浏览精选</a>
+        <a class="btn btn-ghost" href="#topics">了解专题解析</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>860+</strong><span>收录专题</span></div>
+        <div><strong>120+</strong><span>合作创作者</span></div>
+        <div><strong>24h</strong><span>内容更新巡检</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜晚山脊上方的星河，象征异族另类与猪另类在线的小众影像探索氛围" loading="lazy" width="900" height="675">
+    </div>
+  </div>
+</section>
+
+<!-- 精选 -->
+<section id="picks">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">FEATURED</div>
+      <h2>异族另类与猪另类在线精选：本期值得停留的作品与专题</h2>
+      <p>精选区按月更新，围绕异族另类、猪另类两条线索展开编排。你可以用下方标签快速筛选，点击卡片上的点赞或收藏按钮即可留下自己的偏好记录。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="内容标签筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="异族另类">异族另类</button>
+      <button class="chip" data-filter="猪另类">猪另类</button>
+      <button class="chip" data-filter="影像实验">影像实验</button>
+      <button class="chip" data-filter="访谈">访谈</button>
+      <span class="filter-note" id="filterNote">当前显示全部内容</span>
+    </div>
+
+    <div class="card-grid" id="cardGrid">
+      <article class="card" data-tags="异族另类 影像实验">
+        <div class="card-media">
+          <span class="card-tag">异族另类</span>
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70" alt="雾气中的荒野公路，对应异族另类题材中的陌生空间叙事" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>《陌生之地》：异族另类叙事里的空间与身份</h3>
+          <p>一组以迁徙与陌生环境为线索的短片合集，讨论异族另类如何用场景替代台词，完成身份的自述。</p>
+          <div class="card-meta"><span>专题 · 12分钟</span><span>2026/12/01</span></div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 点赞 <span class="like-count">128</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="猪另类 影像实验">
+        <div class="card-media">
+          <span class="card-tag">猪另类</span>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="薄雾笼罩的松林，呈现猪另类实验影像中常见的静谧质感" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>《慢镜头里的日常》：猪另类影像的节奏实验</h3>
+          <p>把吃饭、走动、收拾房间放大到极慢帧率，猪另类影像用时间感制造陌生化，本专题整理了七组样片。</p>
+          <div class="card-meta"><span>样片 · 9分钟</span><span>2026/11/28</span></div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 点赞 <span class="like-count">96</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="异族另类 访谈">
+        <div class="card-media">
+          <span class="card-tag">访谈</span>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="两位创作者在桌前交流拍摄构思，呼应异族另类与猪另类在线创作者访谈专栏" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>创作者对话：把边缘经验拍成可被理解的语言</h3>
+          <p>四位长期做异族另类题材的创作者谈预算、器材与自我审查，分享如何在极小成本下保持表达完整。</p>
+          <div class="card-meta"><span>访谈 · 15分钟</span><span>2026/11/25</span></div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 点赞 <span class="like-count">214</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="猪另类 访谈">
+        <div class="card-media">
+          <span class="card-tag">猪另类</span>
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="堆满素材与胶片的剪辑工作台，对应猪另类影像后期整理工作场景" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>后期手记：猪另类短片的剪辑与声音处理</h3>
+          <p>从素材命名到声音分层，一组猪另类短片作者把工作流程公开，附带三段可回听的声音素材。</p>
+          <div class="card-meta"><span>手记 · 11分钟</span><span>2026/11/20</span></div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 点赞 <span class="like-count">73</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="异族另类 影像实验">
+        <div class="card-media">
+          <span class="card-tag">影像实验</span>
+          <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=800&q=70" alt="星轨长曝光画面，象征异族另类影像对时间与光线的实验" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>光线笔记：异族另类作品中的低照度美学</h3>
+          <p>当预算只够一支灯，异族另类创作者如何用环境光塑造情绪？本文拆解六种常见布光思路。</p>
+          <div class="card-meta"><span>解析 · 13分钟</span><span>2026/11/16</span></div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 点赞 <span class="like-count">155</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="猪另类 影像实验">
+        <div class="card-media">
+          <span class="card-tag">猪另类</span>
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="城市夜景与霓虹反光，呈现猪另类题材对都市边缘场景的关注" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>都市边缘取景清单：十个适合猪另类题材的地点思路</h3>
+          <p>从天桥到夜班公交，本文给出十个可实操的取景思路与拍摄注意点，所有地点描述均为氛围参考。</p>
+          <div class="card-meta"><span>清单 · 10分钟</span><span>2026/11/12</span></div>
+          <div class="card-actions">
+            <button class="act like" type="button">👍 点赞 <span class="like-count">88</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 专题解析 -->
+<section id="topics" class="alt-bg">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">INSIGHTS</div>
+      <h2>专题解析：把异族另类与猪另类在线的差异讲清楚</h2>
+      <p>不少访客第一次接触这两类内容时会混淆。我们从题材来源、观看方式与社区习惯三个层面做梳理，帮助你在异族另类与猪另类在线平台上更快找到适合自己的入口。</p>
+    </div>
+
+    <div class="cols-2">
+      <div>
+        <ol class="article-list">
+          <li>
+            <span class="num">01</span>
+            <div>
+              <h3>异族另类：以身份与边界为核心</h3>
+              <p>异族另类更多关注族群之间的边界感、迁徙经验与身份自述。在这类影像里，场景往往承担了说明功能，人物的沉默比台词更重要。异族另类与猪另类在线的算法推荐中，这一类内容通常以专题合集的方式出现，方便连续观看。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div>
+              <h3>猪另类：以日常与荒诞感为核心</h3>
+              <p>猪另类倾向于把寻常动作放到不寻常的节奏里，通过慢放、反复、错位制造荒诞感。它不追求情节冲突，而更看重观看过程中的不适与好奇。在猪另类在线的内容池中，短片段往往比长片更容易获得讨论。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div>
+              <h3>观看入口：专题化与标签化并重</h3>
+              <p>异族另类与猪另类在线采用专题加标签的双重组织方式。专题负责策展，标签负责检索。用户既可以从首页按主题串看，也可以输入关键词直接定位，两种路径共享同一份内容索引。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <div>
+              <h3>社区习惯：克制表达，鼓励长评</h3>
+              <p>平台更鼓励长评而非短句刷屏。评论区的排序逻辑偏向有实质内容的段落，这也让异族另类与猪另类在线的讨论环境保持了相对稳定的质量。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="林间小径与斑驳光影，象征异族另类与猪另类在线专题解析中探讨的边界与路径" loading="lazy" width="800" height="533">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 创作者说 -->
+<section id="voices">
+  <div class="wrap">
+    <div class="feature-panel">
+      <div style="grid-column:1/-1;max-width:60ch;">
+        <h2>创作者说：在异族另类与猪另类在线发布内容的四条经验</h2>
+        <p>我们邀请了长期在站内发布内容的创作者，把他们的经验浓缩成四条可执行的建议。无论你拍的是异族另类题材还是猪另类影像，这些经验都能帮你少走弯路。</p>
+      </div>
+      <div class="mini-stat"><strong>01</strong><span>先定观看节奏，再剪画面：节奏决定了另类影像的辨识度。</span></div>
+      <div class="mini-stat"><strong>02</strong><span>声音是第二主角：低频噪声与人声距离能显著改变观感。</span></div>
+      <div class="mini-stat"><strong>03</strong><span>把说明写进标题与首帧：异族另类与猪另类在线更重视可检索性。</span></div>
+      <div class="mini-stat"><strong>04</strong><span>保持系列感：连续发布三集以上，更容易被算法与观众记住。</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 索引清单 -->
+<section id="index" class="alt-bg">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">INDEX</div>
+      <h2>索引清单：近期更新与热门讨论一览</h2>
+      <p>右侧为站内讨论热度较高的帖子，左侧为近期更新的专题。清单每周二、周五各刷新一次，可作为回到异族另类与猪另类在线时的快速入口。</p>
+    </div>
+    <div class="cols-2">
+      <div>
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="摊开的手账与笔，对应异族另类与猪另类在线的内容索引与更新记录" loading="lazy" width="800" height="533">
+      </div>
+      <ul class="article-list">
+        <li>
+          <span class="num">A</span>
+          <div>
+            <h3>《边界练习》系列第三集上线</h3>
+            <p>延续异族另类题材的边境叙事，本集加入更多环境音采样。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">B</span>
+          <div>
+            <h3>猪另类短片征集：主题“重复的一天”</h3>
+            <p>征集截至月底，入选作品将在下月专题中集中展示。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">C</span>
+          <div>
+            <h3>新手问答：如何判断一部片是否属于猪另类</h3>
+            <p>从节奏、视角、日常性三个维度给出的判断参考。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">D</span>
+          <div>
+            <h3>异族另类影像的片头设计讨论</h3>
+            <p>社区成员分享了十二种低成本片头方案，附实现思路。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">E</span>
+          <div>
+            <h3>年终盘点：本年度最常被收藏的二十个专题</h3>
+            <p>依据站内收藏数据整理，异族另类与猪另类各占半数。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 评论 -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">COMMUNITY</div>
+      <h2>社区讨论：关于异族另类与猪另类在线的观众声音</h2>
+      <p>以下评论来自站内精选话题，已做匿名处理。我们更看重观点的完整度，因此每条评论都保留了作者原话的结构。</p>
+    </div>
+    <div class="comment-box">
+      <h3>本期话题：你第一次被另类影像打动是什么时刻？</h3>
+      <div class="comment">
+        <div class="avatar" aria-hidden="true">林</div>
+        <div>
+          <div class="who">林间慢行<span class="time">2026/11/29</span></div>
+          <p>是在异族另类的一个长镜头里，人物什么都没说，只是站在路口等一趟车。那种等待感比任何解释都更有力。</p>
+        </div>
+      </div>
+      <div class="comment">
+        <div class="avatar" aria-hidden="true">周</div>
+        <div>
+          <div class="who">周末剪辑<span class="time">2026/11/27</span></div>
+          <p>猪另类对我来说是节奏的错位。明明是很普通的一顿饭，被切成十二段之后，突然就让人停下来想很多。</p>
+        </div>
+      </div>
+      <div class="comment comment-more" id="moreComments">
+        <div class="avatar" aria-hidden="true">叶</div>
+        <div>
+          <div class="who">叶片与光<span class="time">2026/11/24</span></div>
+          <p>我最早是冲着画面去的，后来才发现异族另类与猪另类在线的专题说明写得很好，读完再回看，注意到的细节完全不一样。</p>
+        </div>
+      </div>
+      <div class="comment comment-more" id="moreComments2">
+        <div class="avatar" aria-hidden="true">陈</div>
+        <div>
+          <div class="who">陈年胶片<span class="time">2026/11/21</span></div>
+          <p>做了一年猪另类短片，最大的体会是别急着加解释。让观众自己卡一下，那种停顿才是内容的一部分。</p>
+        </div>
+      </div>
+      <button class="toggle-comments" id="toggleComments" type="button">展开更多评论</button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="alt-bg">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>常见问题：关于异族另类与猪另类在线的使用说明</h2>
+      <p>下面汇总了访客最常提出的几个问题，点击问题即可展开查看。若仍有疑问，可通过页脚的联系方式反馈。</p>
+    </div>
+
+    <div class="faq-item open">
+      <button class="faq-q" type="button" aria-expanded="true">异族另类与猪另类在线是免费浏览的吗？<span class="arrow" aria-hidden="true">▶</span></button>
+      <div class="faq-a">是的，站内专题阅读、索引查看与社区讨论均为免费开放。部分创作者提供的补充素材需要申请获取，申请与审核流程均在站内完成，不收取额外费用。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">如何快速找到某个特定专题？<span class="arrow" aria-hidden="true">▶</span></button>
+      <div class="faq-a">在页面顶部搜索框输入关键词即可过滤，支持按标题与标签匹配。也可以在精选区使用标签筛选按钮，或前往索引清单查看近期更新。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的记录会保存吗？<span class="arrow" aria-hidden="true">▶</span></button>
+      <div class="faq-a">浏览过程中，点赞与收藏的即时状态会保留在当前页面，方便你对比各专题的偏好。刷新页面后状态会重置，这是当前页面交互的设计方式。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">内容是否适合所有年龄段的访客？<span class="arrow" aria-hidden="true">▶</span></button>
+      <div class="faq-a">站内内容以影像解析、访谈与社区讨论为主，文字与图片均经过编辑筛选，适合希望了解另类影像表达方式的普通访客阅读，不包含任何成人向内容。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">创作者如何提交自己的作品或专题？<span class="arrow" aria-hidden="true">▶</span></button>
+      <div class="faq-a">可将作品简介、时长与联系方式发送至页脚公布的邮箱。编辑团队一般会在五个工作日内回复，通过初审的内容会进入下一期专题备选。</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>异族另类与猪另类在线</h4>
+        <p>一个面向另类影像爱好者的小众文化阅读与观看社区，专注异族另类与猪另类两条内容线索，提供专题精选、创作者访谈与持续更新。</p>
+        <p>关键词：异族另类 · 猪另类 · 另类影像 · 亚文化社区</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#picks">精选内容</a></li>
+          <li><a href="#topics">专题解析</a></li>
+          <li><a href="#voices">创作者说</a></li>
+          <li><a href="#index">索引清单</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <p>投稿与反馈邮箱：hello@example.com</p>
+        <p>内容更新巡检：每日 09:00 / 21:00</p>
+        <p><a href="#faq">查看常见问题</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 异族另类与猪另类在线 · 保留所有权利</span>
+      <span>内容面向成年访客 · 理性浏览</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"异族另类与猪另类在线",
+  "url":"https://example.com/",
+  "description":"异族另类与猪另类在线是一个专注细分另类影像与亚文化内容的阅读与观看社区，提供专题精选、创作者访谈、索引清单与社区讨论。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"异族另类与猪另类在线"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function onScroll(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 420);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var text = card.textContent.toLowerCase();
+      var tagOK = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var kwOK = kw === '' || text.indexOf(kw) !== -1;
+      var visible = tagOK && kwOK;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var label = activeFilter === 'all' ? '全部内容' : activeFilter;
+    if(kw !== '') label += ' · 关键词“' + searchInput.value.trim() + '”';
+    filterNote.textContent = '当前显示：' + label + '（' + shown + ' 项）';
+    if(shown === 0){
+      filterNote.textContent = '没有匹配内容，请更换关键词或标签';
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast('搜索已完成，共匹配 ' + cards.filter(function(c){return c.style.display !== 'none';}).length + ' 项');
+    document.getElementById('picks').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var toggleComments = document.getElementById('toggleComments');
+  toggleComments.addEventListener('click', function(){
+    var items = document.querySelectorAll('.comment-more');
+    var isOpen = items[0].classList.contains('show');
+    items.forEach(function(it){ it.classList.toggle('show', !isOpen); });
+    toggleComments.textContent = isOpen ? '展开更多评论' : '收起评论';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
